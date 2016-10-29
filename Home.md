@@ -6,7 +6,7 @@ Alunos: Bruno Gabriel, Clóvis Gabriel, Daniel San, Jonathas Lima.
 # Visão Geral - Módulo atendente
 
 ## Diagrama de interação entre os módulos:
-![diagram](https://raw.githubusercontent.com/QueueManager/AttendantModule/master/diagram.png)
+![diagram](https://raw.githubusercontent.com/QueueManager/AttendantModule.X/master/media/diagram.png)
 
 ## Especificações da comunicação:
 O módulo Usuário precisa saber qual atendente será responsável pela próxima senha a ser atendida, uma vez que haverá mais de um atendente. Uma forma simples de executar tal tarefa é através de requisições. O processo de requisição se dará da seguinte forma:
